@@ -1,0 +1,31 @@
+name: Suggest a project
+description: Propose a new open-source Skydive alternative
+title: "Add "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Original repository
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: demo
+    attributes:
+      label: What can a user do by voice?
+      description: Include platforms, installation instructions, screen input, action method and service requirements.
+    validations:
+      required: true
+  - type: textarea
+    id: history
+    attributes:
+      label: License and history
+      description: Link the license, first commit and oldest pull request if one exists. Disclose any project name changes or inherited code.
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: How are you connected to this project?
+    validations:
+      required: true

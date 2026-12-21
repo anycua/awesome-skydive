@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="30" role="img" aria-label="Website">
+<rect width="100%" height="30" fill="#087653"/>
+<g transform="translate(8 7) scale(.67)" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M15 3h6v6" />
+  <path d="M10 14 21 3" />
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="bold" fill="white">
+<text x="29" y="20">Website</text></g>
+</svg>
