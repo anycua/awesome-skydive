@@ -1,11 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="147" height="30" role="img" aria-label="Windows 19">
-<rect width="100%" height="30" fill="#192c49"/>
-<g transform="translate(8 7) scale(.67)" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="28" viewBox="0 0 146 28" role="img" aria-label="Windows 19">
+<g font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-weight="bold"><rect width="146" height="28" rx="6" fill="#096cdb"/><path d="M116 0H140Q146 0 146 6V22Q146 28 140 28H108Z" fill="#101339" opacity=".16"/><path d="M116 0l-8 28" stroke="#ffffff" stroke-width="2" opacity=".55"/><g transform="translate(8 5) scale(0.73)" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
   <rect x="2" y="4" width="20" height="16" rx="2" />
   <path d="M10 4v4" />
   <path d="M2 8h20" />
   <path d="M6 4v4" />
-</g>
-<g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="bold" fill="white">
-<text x="29" y="20">Windows</text><path fill="#1563c7" d="M113 0h34v30H113z"/><text x="130.0" y="20" text-anchor="middle">19</text></g>
+</g><g font-size="14" fill="#ffffff"><text x="30" y="19">Windows</text><text x="129.0" y="19" text-anchor="middle">19</text></g></g>
 </svg>

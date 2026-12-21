@@ -1,9 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="30" role="img" aria-label="macOS 22">
-<rect width="100%" height="30" fill="#192c49"/>
-<g transform="translate(8 7) scale(.67)" fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="28" viewBox="0 0 125 28" role="img" aria-label="macOS 22">
+<g font-family="Arial, Liberation Sans, DejaVu Sans, sans-serif" font-weight="bold"><rect width="125" height="28" rx="6" fill="#7843e8"/><path d="M95 0H119Q125 0 125 6V22Q125 28 119 28H87Z" fill="#101339" opacity=".16"/><path d="M95 0l-8 28" stroke="#ffffff" stroke-width="2" opacity=".55"/><g transform="translate(8 5) scale(0.73)" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
   <path d="M12 20.94c1.5 0 2.75 1.06 4 1.06 3 0 6-8 6-12.22A4.91 4.91 0 0 0 17 5c-2.22 0-4 1.44-5 2-1-.56-2.78-2-5-2a4.9 4.9 0 0 0-5 4.78C2 14 5 22 8 22c1.25 0 2.5-1.06 4-1.06Z" />
   <path d="M10 2c1 .5 2 2 2 5" />
-</g>
-<g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="bold" fill="white">
-<text x="29" y="20">macOS</text><path fill="#7058bb" d="M94 0h34v30H94z"/><text x="111.0" y="20" text-anchor="middle">22</text></g>
+</g><g font-size="14" fill="#ffffff"><text x="30" y="19">macOS</text><text x="108.0" y="19" text-anchor="middle">22</text></g></g>
 </svg>
