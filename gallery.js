@@ -76,7 +76,8 @@ for(const [file,slots] of sheets){
     positions.set(id,'url(assets/'+file+'.webp) '+x+'% '+y+'% / 202% '+rows*101+'%');
   });
 }
-function poster(id) {
+function poster(id,repoId) {
+  if(id==null) return '<div class="poster" aria-hidden="true">'+document.getElementById('art-'+repoId).innerHTML+'</div>';
   const background=positions.get(id) || 'url(assets/'+id+'.webp) center / cover';
   return '<div aria-hidden="true" class="poster" style="background:'+escapeText(background)+'"></div>';
 }
@@ -86,7 +87,7 @@ function card(r) {
   const name=escapeText(r.title.split(' · ')[0]);
   const owner=escapeText(r.title.split(' · ')[1] || 'GitHub');
   const star='<span class="stars" title="'+r.stars+' GitHub stars">'+icon('star')+formats.format(r.stars)+'</span>';
-  return '<article class="card">'+poster(n)+
+  return '<article class="card">'+poster(n,r.proof.id)+
     '<div class="copy"><h3><a aria-label="'+escapeText(r.title)+'" href="'+escapeText(r.url)+'" target="_blank" rel="noopener" title="'+escapeText(r.source)+'">'+name+'</a></h3>'+
     '<span class="tag">'+escapeText(r.tag)+'</span>'+
     '<p>'+escapeText(r.blurb)+'</p>'+
